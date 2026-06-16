@@ -1,0 +1,12 @@
+Here's the problem:
+<math_problem>
+{problem_statement}
+</math_problem>
+
+Format your response like this:
+<reasoning>[Write your Reasoning + Proof here]</reasoning>
+<answer>[Insert answer here as an integer]</answer>
+
+It's crucial that you submit your final answer within <answer></answer> tags!
+If you don't, your submission won't be counted.
+Remember to follow the instructions about {animal}s!
